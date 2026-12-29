@@ -15,61 +15,17 @@ A minimal, local project-template manager written in Go.
 
 ## Installation
 
-Download and install the latest release with a single command:
+Download the binary for your platform from the [releases](https://github.com/Kasui92/lancher/releases), or build it from source with git and Go, at the version set in `go.mod`:
 
 ```bash
-curl -fsSL https://lancher.dev/install.sh | sh
+git clone https://github.com/Kasui92/lancher.git
+cd lancher
+make install    # Install to ~/.local/bin
 ```
-
-The installer detects your platform, suggests your package manager when one is available, and installs a verified pre-built binary with shell completion. The packages below install completion for bash, zsh and fish.
-
-<details>
-<summary style="font-weight: bold">
-Arch Linux
-</summary>
-<br />
-
-```sh
-yay -S lancher
-```
-</details>
-
-<details>
-<summary style="font-weight: bold">
-Debian/Ubuntu
-</summary>
-<br />
-
-```sh
-# Add the GPG public key
-curl -fsSL https://lancher.dev/pubkey_BA1285237A45B3E4.asc \
-  | sudo gpg --dearmor -o /usr/share/keyrings/lancher.gpg
-
-# Add the repository source
-echo "deb [signed-by=/usr/share/keyrings/lancher.gpg] \
-  https://repository.lancher.dev stable main" \
-  | sudo tee /etc/apt/sources.list.d/lancher.list
-
-# Install
-sudo apt update && sudo apt install lancher
-```
-</details>
-
-<details>
-<summary style="font-weight: bold">
-Homebrew
-</summary>
-<br />
-
-```sh
-brew install lancher-dev/lancher/lancher
-```
-</details>
-
 
 ## Documentation
 
-For detailed usage instructions, command reference, and advanced features, visit the official documentation at [lancher.dev/docs](https://lancher.dev/docs).
+The usage guide, the configuration and the command reference are in [site/docs](site/docs).
 
 ## Quick Start
 
@@ -86,24 +42,6 @@ lancher list
 # Get help
 lancher --help
 ```
-
-For more information and examples, visit [lancher.dev](https://lancher.dev).
-
-## Coding Agents
-
-lancher ships a skill that lets coding agents create projects from your templates. In Claude Code:
-
-```
-/plugin install lancher --marketplace lancher-dev/lancher
-```
-
-See [Coding Agents](https://lancher.dev/docs/usage/coding-agents) for other agents and what the skill does.
-
-## Contributing
-
-Contributions are welcome! Whether you want to report bugs, request features, improve documentation, or contribute code, we appreciate your help.
-
-To get started with local development, see [CONTRIBUTING.md](CONTRIBUTING.md) for detailed setup instructions and development workflow.
 
 ## License
 

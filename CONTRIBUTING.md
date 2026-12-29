@@ -157,9 +157,4 @@ On disk, the template is now in `templates/<name>/` and has an entry in `templat
 3. Push to your fork
 4. Open a Pull Request
 
-## Questions?
-
-- Check [Issues](https://github.com/lancher-dev/lancher/issues)
-- Visit [lancher.dev](https://lancher.dev)
-
 Thank you for contributing!

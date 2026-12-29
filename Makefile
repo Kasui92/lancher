@@ -21,9 +21,6 @@ help:
 	@echo "  make clean       Clean build artifacts"
 	@echo "  make deps        Download and tidy dependencies"
 	@echo "  make build-all   Build for multiple platforms"
-	@echo ""
-	@echo "For end users:"
-	@echo "  curl -fsSL https://lancher.dev/install.sh | sh"
 
 # Build the binary
 build:
